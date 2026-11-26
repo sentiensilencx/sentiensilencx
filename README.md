@@ -12,7 +12,7 @@ Some other portfolios that are very much in-progress: <a href="https://nine-eigh
 
 Some of my shipped projects that I use daily: 
 - <a href="https://foli-zero.vercel.app">folix</a>, web-app music player for local music files! It's still in development, but the prototype is functional >:D.
-- <a href="https://seven-two-psi.vercel.app">seven</a>, which is a markdown editor that I myself: use daily.
+- <a href="https://sevenmd.vercel.app/">seven</a>, a simple, beautiful, and local markdown editor that I use daily!
 - <a href="https://pancake-henna.vercel.app/">Pancake wiki</a>, which is a Vitepress based Wikipedia for weird stuff I stumbled upon whilst being on the web.
 - <a href="https://retroark.vercel.app/">retroark</a>, a retro-looking, hand-recorded sfx, crt-screen-kinda to-do app. I'm not exactly sure why I made it, but it feels very tactile and fun to use.
 - <a href="https://reflexxyz.vercel.app/">Reflex</a>, which is literally just <a href="https://github.com/cinnyapp/cinny">Cinny</a>, just with DM Sans. Would classify as abandoned, I wouldn't recommend relying on it. But worth mentioning because, yeah.
